@@ -78,3 +78,15 @@
                 #wrapper { width: auto; margin: 20px 0; }
                 #main { width: auto; }
             }
+
+            img.me {
+                float: right;
+                width: 150px;
+                height: auto;
+                margin: 0 0 10px 15px;
+                border-radius: 4px;
+            }
+
+            @media (max-width: 520px) {
+                img.me { width: 110px; margin-left: 10px; }
+            }
